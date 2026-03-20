@@ -1,0 +1,22 @@
+.container {
+  margin: 3rem;
+  text-align: center;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.items {
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+  padding: 20px;
+  align-items: center;
+}
+
+.payButton {
+  font-size: 20px;
+  padding: 10px 24px;
+  width: 100px;
+  max-height: 50%;
+  border-radius: 10px;
+  background-color: rgba(0, 128, 255, 0.774);
+}

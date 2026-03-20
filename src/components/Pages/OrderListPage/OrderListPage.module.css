@@ -1,0 +1,15 @@
+.tempOrder {
+  margin: 3rem;
+}
+
+.section {
+  width: 100%;
+  max-width: 420px;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  padding: 1rem;
+  background-color: #3356f1c2;
+  margin: 10px auto;
+  border-radius: 12px;
+}

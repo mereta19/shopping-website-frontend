@@ -1,0 +1,32 @@
+h1 {
+  text-align: center;
+  margin-top: 20px;
+  font-size: 2rem;
+  color: #d4f5f9;
+  font-family: Georgia, "Times New Roman", Times, serif;
+}
+
+h3 {
+  margin-top: 30px;
+  font-family: Georgia, "Times New Roman", Times, serif;
+}
+
+.photo {
+  display: block;
+  margin: 20px auto;
+  height: 300px;
+  width: 90%;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+}
+
+.container {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  padding: 1rem;
+  border-radius: 12px;
+  background-color: rgba(40, 106, 236, 0.649);
+  color: black;
+}

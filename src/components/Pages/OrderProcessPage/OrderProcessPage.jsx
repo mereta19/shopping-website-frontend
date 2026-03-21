@@ -91,6 +91,14 @@ function OrderProcessPage() {
     })
     .filter((item) => item !== null);
 
+  useEffect(() => {
+    orderedItems.forEach((item) => {
+      if (item.stock < 0) {
+        alert(item.name + " is out of stock");
+      }
+    });
+  }, [orderedItems]);
+
   const handleRemoveOrderItem = async (item) => {
     try {
       await deleteOrderItem(item.orderItemId, auth.token);
